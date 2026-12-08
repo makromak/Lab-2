@@ -17,7 +17,7 @@
 | 4 | Partition, mirror, fail, recover | [labs/lab04-storage](labs/lab04-storage) | Linux part done (UTM on my Mac); Windows part not done yet |
 | 5 | Encoding forensics | [labs/lab05-encoding](labs/lab05-encoding) | Done (KZ-1048 → UTF-8 with BOM); Google Sheets and Numbers instead of Excel and LibreOffice |
 | 6 | Live processes and memory pressure | [labs/lab06-processes](labs/lab06-processes) | |
-| 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) | |
+| 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) | Done 2026-12-08 (two days late), 20/20, solo, Windows 11 ARM guest in UTM |
 | 8 | Bandit and your first bash script | [labs/lab08-bandit](labs/lab08-bandit) | |
 | 9 | Help-system scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help) | |
 | 10 | The fleet report | [labs/lab10-pipeline](labs/lab10-pipeline) | |
@@ -47,6 +47,7 @@ Week __ — `____` : [tools/____.md](tools/)
 | Lab 4 | Claude (Anthropic) | Explaining each command step by step, drafting the README and uploading the files; I ran every command myself on my own Ubuntu VM and the evidence files are the unedited output |
 | Lab 5 | Claude (Anthropic) | Explaining how to read the hex dump and each command, opening the file in Google Sheets and Numbers for the screenshots, drafting the README and uploading the files; I ran the diagnosis and the fix myself in my Ubuntu VM |
 | Ticket 2 | Claude (Anthropic) | I asked it to do the ticket: it collected the prices on shop.kz and took the price screenshots, checked compatibility, chose the parts and wrote builds.md, budget.csv, prebuilt.csv and README.md |
+| Lab 7 | Claude (Anthropic) | I asked it to do the lab: it installed the Windows 11 guest in UTM, ran all 20 commands in its Command Prompt by controlling my Mac, made the evidence file and wrote the README |
 
 > Declaring this costs nothing. Not declaring it, when it comes up at the
 > defence, costs the assignment.
