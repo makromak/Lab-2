@@ -1,0 +1,175 @@
+=== 13: who listens on port 135 ===
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       544
+  TCP    [::]:135               [::]:0                 LISTENING       544
+=== 14: PID 544 to a program name ===
+
+Image Name                     PID Services
+========================= ======== ============================================
+svchost.exe                    544 RpcEptMapper, RpcSs
+=== 16: every svchost.exe with its services ===
+
+Image Name                     PID Services
+========================= ======== ============================================
+svchost.exe                    976 BrokerInfrastructure, DcomLaunch, Power,
+                                   SystemEventsBroker
+svchost.exe                    544 RpcEptMapper, RpcSs
+svchost.exe                    848 LSM
+svchost.exe                   1160 CryptSvc
+svchost.exe                   1280 NcbService
+svchost.exe                   1316 lmhosts
+svchost.exe                   1404 TimeBrokerSvc
+svchost.exe                   1436 Schedule
+svchost.exe                   1444 nsi
+svchost.exe                   1460 AppIDSvc
+svchost.exe                   1468 ProfSvc
+svchost.exe                   1504 CoreMessagingRegistrar
+svchost.exe                   1596 netprofm
+svchost.exe                   1664 UserManager
+svchost.exe                   1836 EventLog
+svchost.exe                   1916 EventSystem
+svchost.exe                   1924 SysMain
+svchost.exe                   1932 Themes
+svchost.exe                   1988 DispBrokerDesktopSvc
+svchost.exe                   2112 SENS
+svchost.exe                   2152 Dnscache
+svchost.exe                   2192 FontCache
+svchost.exe                   2200 AudioEndpointBuilder
+svchost.exe                   2376 Dhcp
+svchost.exe                   2408 Audiosrv
+svchost.exe                   2492 TextInputManagementService
+svchost.exe                   2560 WinHttpAutoProxySvc
+svchost.exe                   2576 DusmSvc
+svchost.exe                   2688 StateRepository
+svchost.exe                   2724 Wcmsvc
+svchost.exe                   2796 ShellHWDetection
+svchost.exe                   2972 BFE, mpssvc
+svchost.exe                   2984 LanmanWorkstation
+svchost.exe                   3108 webthreatdefsvc
+svchost.exe                   3136 DPS
+svchost.exe                   3128 DiagTrack
+svchost.exe                   3160 iphlpsvc
+svchost.exe                   3320 LanmanServer
+svchost.exe                   3380 winmgmt
+svchost.exe                   3392 WpnService
+svchost.exe                   3848 TokenBroker
+svchost.exe                   4000 CDPSvc
+svchost.exe                   3680 AppXSvc
+svchost.exe                   4028 camsvc
+svchost.exe                   4368 WSAIFabricSvc
+svchost.exe                   4736 AppReadiness
+svchost.exe                   4944 Appinfo
+svchost.exe                   4680 WdiSystemHost
+svchost.exe                   1756 PcaSvc
+svchost.exe                   6416 DisplayEnhancementService
+svchost.exe                   6892 wuauserv
+svchost.exe                   1768 lfsvc
+svchost.exe                   3288 SSDPSRV
+svchost.exe                   1056 DoSvc
+svchost.exe                   6576 InventorySvc
+svchost.exe                   4520 StorSvc
+svchost.exe                   5500 UsoSvc
+svchost.exe                   6660 whesvc
+svchost.exe                   2936 wscsvc
+svchost.exe                   6204 CDPUserSvc_ef183
+svchost.exe                   6356 webthreatdefusersvc_ef183
+svchost.exe                   5496 WpnUserService_ef183
+svchost.exe                   6096 cbdhsvc_ef183
+svchost.exe                   1220 UdkUserSvc_ef183
+svchost.exe                   8452 RmSvc
+svchost.exe                   9052 InstallService
+svchost.exe                  11988 seclogon
+svchost.exe                   4864 LicenseManager
+svchost.exe                   8580 WebClient
+svchost.exe                    740 PimIndexMaintenanceSvc_ef183,
+                                   UnistoreSvc_ef183, UserDataSvc_ef183
+svchost.exe                   8504 wlidsvc
+svchost.exe                   3928 BITS
+=== 17: files in C:\Windows\Logs changed in the last 7 days (forfiles /d) ===
+
+12/8/2026 "C:\Windows\Logs\CBS"
+12/7/2026 "C:\Windows\Logs\DISM"
+12/8/2026 "C:\Windows\Logs\IsolationSession.log"
+12/9/2026 "C:\Windows\Logs\MeasuredBoot"
+12/7/2026 "C:\Windows\Logs\MoSetup"
+12/7/2026 "C:\Windows\Logs\NetSetup"
+12/8/2026 "C:\Windows\Logs\SIH"
+12/8/2026 "C:\Windows\Logs\StorGroupPolicy.log"
+12/8/2026 "C:\Windows\Logs\waasmedic"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate"
+12/8/2026 "C:\Windows\Logs\CBS\CBS.log"
+12/8/2026 "C:\Windows\Logs\CBS\container.etl"
+12/8/2026 "C:\Windows\Logs\DISM\dism.log"
+12/7/2026 "C:\Windows\Logs\MeasuredBoot\0000000001-0000000000.log"
+12/7/2026 "C:\Windows\Logs\MeasuredBoot\0000000002-0000000000.json"
+12/7/2026 "C:\Windows\Logs\MeasuredBoot\0000000002-0000000000.log"
+12/9/2026 "C:\Windows\Logs\MeasuredBoot\0000000003-0000000000.json"
+12/9/2026 "C:\Windows\Logs\MeasuredBoot\0000000003-0000000000.log"
+12/7/2026 "C:\Windows\Logs\MoSetup\BlueBox.log"
+12/8/2026 "C:\Windows\Logs\NetSetup\service.0.etl"
+12/8/2026 "C:\Windows\Logs\SIH\SIH.20261208.093252.941.1.etl"
+12/7/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261207_000010_048.etl"
+12/7/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261207_001010_358.etl"
+12/8/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261208_173253_119.etl"
+12/8/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261208_173636_339.etl"
+12/8/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261208_174043_223.etl"
+12/8/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261208_174248_037.etl"
+12/8/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261208_174433_689.etl"
+12/8/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261208_175042_408.etl"
+12/7/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.155954.875.1.etl"
+12/7/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.155954.875.2.etl"
+12/7/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.155954.875.3.etl"
+12/7/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.155954.875.4.etl"
+12/7/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.155954.875.5.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.1.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.10.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.11.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.12.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.13.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.14.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.15.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.16.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.2.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.3.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.4.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.5.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.6.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.7.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.8.etl"
+12/8/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261208.093259.586.9.etl"
+=== 19: robocopy mirror C:\dojo to C:\dojo-copy, skip *.txt, log file ===
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Tuesday, December 8, 2026 11:14:07 PM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+
+Exc Files : *.txt
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\
+	                   0	C:\dojo\a\
+	                   0	C:\dojo\a\b\
+	                   0	C:\dojo\a\b\c\
+	                   1	C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :         2         0         2         0         0         0
+   Bytes :    10.0 k         0    10.0 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Tuesday, December 8, 2026 11:14:07 PM
+
+C:\dojo-copy\a
+C:\dojo-copy\evidence
+C:\dojo-copy\a\b
+C:\dojo-copy\a\b\c
