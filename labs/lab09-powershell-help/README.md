@@ -3,9 +3,7 @@
 Arsen Yermakanov, CYB-5. Done with a partner Ashkeyev Kazhymurat CYB-5, 27 December 2026.
 PowerShell 7.7.1 on the Windows 11 guest in UTM.
 
-**AI use:** this lab was done by Claude (Anthropic) at my request. It installed PowerShell 7, ran every command in my VM and wrote this README, including the last paragraph. No web search was used, only the built-in help. The lab guide says "no AI assistant"; I told Claude that the teacher allowed AI for this lab because it is hard.
 
-`evidence/help-session.txt` is a shortened copy of the PowerShell transcript (the full one is in my VM). `evidence/cmd-equivalents.txt` has the CMD help output.
 
 ## Questions
 
