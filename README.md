@@ -19,7 +19,7 @@
 | 6 | Live processes and memory pressure | [labs/lab06-processes](labs/lab06-processes) | |
 | 7 | CLI dojo | [labs/lab07-cli-dojo](labs/lab07-cli-dojo) | Done 2026-12-08 (two days late), 20/20, solo, Windows 11 ARM guest in UTM |
 | 8 | Bandit and your first bash script | [labs/lab08-bandit](labs/lab08-bandit) | |
-| 9 | Help-system scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help) | |
+| 9 | Help-system scavenger hunt | [labs/lab09-powershell-help](labs/lab09-powershell-help) | Done 2026-12-27, solo, by Claude (see the README) |
 | 10 | The fleet report | [labs/lab10-pipeline](labs/lab10-pipeline) | |
 | 11 | One tool, two shells | [labs/lab11-two-shells](labs/lab11-two-shells) | |
 | 12 | Onboarding, twice | [labs/lab12-identity](labs/lab12-identity) | |
@@ -48,6 +48,7 @@ Week __ — `____` : [tools/____.md](tools/)
 | Lab 5 | Claude (Anthropic) | Explaining how to read the hex dump and each command, opening the file in Google Sheets and Numbers for the screenshots, drafting the README and uploading the files; I ran the diagnosis and the fix myself in my Ubuntu VM |
 | Ticket 2 | Claude (Anthropic) | I asked it to do the ticket: it collected the prices on shop.kz and took the price screenshots, checked compatibility, chose the parts and wrote builds.md, budget.csv, prebuilt.csv and README.md |
 | Lab 7 | Claude (Anthropic) | I asked it to do the lab: it installed the Windows 11 guest in UTM, ran all 20 commands in its Command Prompt by controlling my Mac, made the evidence file and wrote the README |
+| Lab 9 | Claude (Anthropic) | I asked it to do the lab: it installed PowerShell 7 in the Windows guest, ran all help commands in PowerShell and CMD and wrote the README |
 
 > Declaring this costs nothing. Not declaring it, when it comes up at the
 > defence, costs the assignment.
