@@ -1,0 +1,273 @@
+Shortened copy of the transcript. Blank lines, table headers and the Required/Position/Default lines are removed, other cuts are marked [...].
+PowerShell 7.7.1, start 2026-12-27 18:48:19, end 18:56:37
+
+PS> Get-Command *service*
+Cmdlet  Get-Service
+Cmdlet  New-Service
+Cmdlet  Remove-Service
+Cmdlet  Restart-Service
+Cmdlet  Resume-Service
+Cmdlet  Set-Service
+Cmdlet  Start-Service
+Cmdlet  Stop-Service
+Cmdlet  Suspend-Service
+[... 10 lines cut, no other cmdlets]
+
+PS> Get-Help Stop-Service -Examples
+[... 18 lines cut]
+     --------- Example 3: Stop a service that has dependent services ---------
+    ```powershell
+    Get-Service -Name "iisadmin" | Format-List -Property Name, DependentServices
+    Stop-Service -Name "iisadmin" -Force -Confirm
+    ```
+    The second command stops the IISAdmin service. The **Force** parameter is required to stop a service
+[... rest cut]
+
+PS> Get-Help Stop-Service -Parameter Force
+-Force [<SwitchParameter>]
+    Forces the cmdlet to stop a service even if that service has dependent services.
+
+PS> Get-Command *folder*
+Application  WorkFolders.exe  10.0.2610… C:\WINDOWS\system32\WorkFolders.exe
+
+PS> Get-Alias dir
+Alias  dir -> Get-ChildItem
+
+PS> Get-Help Get-ChildItem -Parameter Recurse
+-Recurse [<SwitchParameter>]
+    Gets the items in the specified locations and in all child items of the locations.
+
+PS> Get-Help Get-ChildItem -Parameter Hidden
+-Hidden [<SwitchParameter>]
+    To get only hidden items, use the **Hidden** parameter or the **Attributes** parameter with the
+    **Hidden** property. By default, `Get-ChildItem` doesn't display hidden items. Use the **Force**
+    parameter to get hidden items.
+
+PS> Get-Help Get-ChildItem -Parameter Force
+-Force [<SwitchParameter>]
+    Allows the cmdlet to get items that otherwise can't be accessed by the user, such as hidden or
+    system files. The **Force** parameter doesn't override security restrictions. Implementation varies
+    by provider. For more information, see
+    [about_Providers](../Microsoft.PowerShell.Core/About/about_Providers.md).
+
+PS> Get-Help Get-ChildItem -Parameter Attributes
+-Attributes [<System.Management.Automation.FlagsExpression`1[System.IO.FileAttributes]>]
+    To find files and folders with commonly used attributes, use the **Attributes** parameter. Or, the
+    parameters **Directory**, **File**, **Hidden**, **ReadOnly**, and **System**.
+[...] - `Hidden` [...]
+
+PS> Get-Help Get-WinEvent -Parameter Newest
+Get-Help: No parameter matches criteria Newest.
+
+PS> Get-Help Get-WinEvent -Parameter MaxEvents
+-MaxEvents [<System.Int64>]
+    Specifies the maximum number of events that are returned. Enter an integer such as 100. The default
+    is to return all the events in the logs or files.
+
+PS> Get-Help Get-WinEvent -Parameter LogName
+-LogName [<System.String[]>]
+    Specifies the event logs that this cmdlet get events from. Enter the event log names in a
+    comma-separated list. Wildcards are permitted. You can also pipe log names to the `Get-WinEvent`
+[...]
+
+PS> Get-WinEvent -LogName System -MaxEvents 20
+[... 20 events]
+
+PS> Get-Help Get-Process -Parameter Name
+-Name [<System.String[]>]
+    Specifies one or more processes by process name. You can specify multiple process names separated by
+    commas and use wildcard characters. Using the `-Name` parameter is optional.
+    Accept wildcard characters?  true
+
+PS> Get-Alias gci
+Alias  gci -> Get-ChildItem
+
+PS> Get-Alias -Definition Get-ChildItem
+Alias  dir -> Get-ChildItem
+Alias  gci -> Get-ChildItem
+Alias  ls -> Get-ChildItem
+
+PS> Get-Command -Noun Item
+Cmdlet  Clear-Item
+Cmdlet  Copy-Item
+Cmdlet  Get-Item
+Cmdlet  Invoke-Item
+Cmdlet  Move-Item
+Cmdlet  New-Item
+Cmdlet  Remove-Item
+Cmdlet  Rename-Item
+Cmdlet  Set-Item
+
+PS> (Get-Command -Noun Item -CommandType Cmdlet).Count
+Get-Command: Parameter set cannot be resolved using the specified named parameters. One or more parameters issued cannot be used together or an insufficient number of parameters were provided.
+
+PS> Get-Command *verb*
+Function  Disable-DeliveryOptimizationVerboseLogs  1.0.3.0  DeliveryOptimization
+Function  Enable-DeliveryOptimizationVerboseLogs  1.0.3.0  DeliveryOptimization
+Cmdlet  Get-Verb
+Cmdlet  Write-Verbose
+
+PS> Get-Verb Create
+
+PS> Get-Verb New
+Verb AliasPrefix Group  Description
+New  n           Common Creates a resource
+
+PS> Get-Process | Get-Member *memory*
+   TypeName: System.Diagnostics.Process
+NonpagedSystemMemorySize64 Property   long NonpagedSystemMemorySize64 {get;}
+PagedMemorySize64          Property   long PagedMemorySize64 {get;}
+PagedSystemMemorySize64    Property   long PagedSystemMemorySize64 {get;}
+PeakPagedMemorySize64      Property   long PeakPagedMemorySize64 {get;}
+PeakVirtualMemorySize64    Property   long PeakVirtualMemorySize64 {get;}
+PrivateMemorySize64        Property   long PrivateMemorySize64 {get;}
+VirtualMemorySize64        Property   long VirtualMemorySize64 {get;}
+[... the same names without 64]
+
+PS> Get-Process | Get-Member *workingset*
+   TypeName: System.Diagnostics.Process
+MaxWorkingSet    Property   System.IntPtr MaxWorkingSet {get;set;}
+MinWorkingSet    Property   System.IntPtr MinWorkingSet {get;set;}
+PeakWorkingSet   Property   int PeakWorkingSet {get;}
+PeakWorkingSet64 Property   long PeakWorkingSet64 {get;}
+WorkingSet       Property   int WorkingSet {get;}
+WorkingSet64     Property   long WorkingSet64 {get;}
+
+PS> Get-Service | Get-Member -MemberType Property
+   TypeName: System.Service.ServiceController#StartupType
+[... 14 properties]
+
+PS> Get-Help about_*operator*
+about_Arithmetic_Operators        HelpFile
+about_Assignment_Operators        HelpFile
+about_Comparison_Operators        HelpFile
+about_Logical_Operators           HelpFile
+about_Operators                   HelpFile
+about_Operator_Precedence         HelpFile
+about_Pipeline_Chain_Operators    HelpFile
+about_Type_Operators              HelpFile
+
+PS> Get-Help about_Comparison_Operators | Out-String -Stream | Select-String -Pattern '-ceq' -SimpleMatch
+[... 31 lines cut]
+Common features
+String comparisons are case-insensitive unless you use the explicit
+case-sensitive operator. To make a comparison operator case-sensitive, add
+a c after the -. For example, -ceq is the case-sensitive version of -eq. To
+make the case-insensitivity explicit, add an i after -. For example, -ieq
+is the explicitly case-insensitive version of -eq.
+[... 500 lines cut]
+
+PS> Get-Command *port*
+Function  Add-PrinterPort  1.1  PrintManagement
+Function  Add-TargetPortToMaskingSet  2.0.0.0  Storage
+Function  Disable-NetworkSwitchEthernetPort  1.0.0.0  NetworkSwitchManager
+[... 82 more lines]
+
+PS> Get-Command Test-*
+Function  Test-Dtc  1.0.0.0  MsDtc
+Function  Test-NetConnection  1.0.0.0  NetTCPIP
+Function  Test-ScriptFileInfo  2.2.6  PowerShellGet
+Function  Test-ScriptFileInfo  1.0.0.1  PowerShellGet
+Cmdlet  Test-AppLockerPolicy  2.0.0.0  AppLocker
+Cmdlet  Test-Certificate  1.0.0.0  PKI
+Cmdlet  Test-Connection
+Cmdlet  Test-DscConfiguration  1.1  PSDesiredStateConfiguration
+[... 8 lines cut]
+
+PS> Get-Help Test-NetConnection -Parameter Port
+-Port <int>
+
+PS> Test-NetConnection example.com -Port 443
+ComputerName     : example.com
+RemoteAddress    : 172.66.147.243
+RemotePort       : 443
+InterfaceAlias   : Ethernet
+SourceAddress    : 192.168.64.4
+TcpTestSucceeded : True
+
+PS> Get-Help Test-Connection -Parameter TcpPort
+-TcpPort <System.Int32>
+    Specifies the TCP port number on the target to be used in the TCP connection test.
+    The cmdlet attempts to make a TCP connection to the specified port on the target.
+    - The cmdlet returns `$true` if a connection is made.
+    - The cmdlet returns `$false` if a connection is not made.
+
+PS> Test-Connection example.com -TcpPort 443
+True
+
+PS> Get-Help Stop-Service -Parameter WhatIf
+-WhatIf [<SwitchParameter>]
+    Shows what would happen if the cmdlet runs. The cmdlet is not run.
+
+PS> Get-Help about_WhatIf
+Get-Help: Get-Help could not find about_WhatIf in a help file in this session.
+
+PS> Get-Help about_CommonParameters | Out-String -Stream | Select-String -Pattern 'WhatIf' -Context 0,3
+[... 473 lines cut]
+Risk management parameters
+-WhatIf
+Displays a message that describes the effect of the command, instead of
+executing the command.
+[... 104 lines cut]
+
+PS> Get-Command *csv*
+Cmdlet  ConvertFrom-Csv
+Cmdlet  ConvertTo-Csv
+Cmdlet  Export-Csv
+Cmdlet  Import-Csv
+[... 12 lines cut, no other cmdlets]
+
+PS> Get-Help Export-Csv
+NAME
+    Export-Csv
+SYNOPSIS
+    Converts objects into a series of character-separated value (CSV) strings and saves the strings to a
+[...] [-NoClobber <SwitchParameter>] [...]
+
+PS> Get-Help Export-Csv -Parameter NoClobber
+-NoClobber [<SwitchParameter>]
+    Use this parameter so that `Export-Csv` does not overwrite an existing file. By default, if the file
+    exists in the specified path, `Export-Csv` overwrites the file without warning.
+
+PS> Get-ExecutionPolicy
+RemoteSigned
+
+PS> Get-Command *executionpolicy*
+Cmdlet  Get-ExecutionPolicy
+Cmdlet  Set-ExecutionPolicy
+
+PS> Get-Help Set-ExecutionPolicy -Parameter Scope
+-Scope [<Microsoft.PowerShell.ExecutionPolicyScope>]
+    Specifies the scope that's affected by an execution policy. The default scope is `LocalMachine`. The
+    parameter accepts the following values:
+    - `MachinePolicy` - Set by a Group Policy for all users of the computer
+    - `UserPolicy` - Set by a Group Policy for the current user of the computer
+    - `Process` - Affects only the current PowerShell session
+    - `CurrentUser` - Affects only the current user
+    - `LocalMachine` - Default scope that affects all users of the computer
+[... 16 lines cut]
+
+PS> Get-ExecutionPolicy -List
+        Scope ExecutionPolicy
+        ----- ---------------
+MachinePolicy       Undefined
+   UserPolicy       Undefined
+      Process       Undefined
+  CurrentUser       Undefined
+ LocalMachine    RemoteSigned
+
+PS> (Get-Command -Noun Item).Count
+9
+
+PS> Get-Help about_*param*
+about_CommonParameters            HelpFile
+about_Functions_Advanced_Paramet… HelpFile
+about_Parameters                  HelpFile
+about_Parameters_Default_Values   HelpFile
+about_Parameter_Binding           HelpFile
+about_Parameter_Sets              HelpFile
+
+PS> Get-Help Get-Service -Full | Out-String -Stream | Select-String -Pattern 'ServiceController' -SimpleMatch
+[...]
+    System.ServiceProcess.ServiceController
+[...]
