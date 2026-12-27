@@ -1,0 +1,182 @@
+Help output from CMD. Long lists are cut at the marks [...], the rest is unchanged.
+
+===== Q1: help =====
+For more information on a specific command, type HELP command-name
+[...]
+DIR            Displays a list of files and subdirectories in a directory.
+[...]
+SC             Displays or configures services (background processes).
+[...]
+(no line for NET or WEVTUTIL in the list)
+
+===== Q1: help stop =====
+This command is not supported by the help utility.  Try "stop /?".
+
+===== Q1: sc /? =====
+
+ERROR:  Unrecognized command
+
+DESCRIPTION:
+        SC is a command line program used for communicating with the
+        Service Control Manager and services.
+USAGE:
+        sc <server> [command] [service name] <option1> <option2>...
+
+
+        The option <server> has the form "\\ServerName"
+        Further help on commands can be obtained by typing: "sc [command]"
+        Commands:
+          query-----------Queries the status for a service, or
+                          enumerates the status for types of services.
+          queryex---------Queries the extended status for a service, or
+                          enumerates the status for types of services.
+          start-----------Starts a service.
+          pause-----------Sends a PAUSE control request to a service.
+          interrogate-----Sends an INTERROGATE control request to a service.
+          continue--------Sends a CONTINUE control request to a service.
+          stop------------Sends a STOP request to a service.
+[...]
+          EnumDepend------Enumerates Service Dependencies.
+[...]
+
+===== Q1: sc stop =====
+DESCRIPTION:
+        Sends a STOP control request to a service.
+USAGE:
+        sc <server> stop [service name] <reason> <comment>
+        <reason> = Optional reason code number for service stop
+                   formed with the following elements in the format:
+
+                        Flag:Major reason:Minor reason
+
+                        [E.g., 1:2:8 means Hardware: Disk (Unplanned)]
+[... table of reason codes]
+       <comment> = Optional comment for the reason above (127 characters maximum)
+
+===== Q1: net help stop =====
+The syntax of this command is:
+
+NET STOP
+service
+
+NET STOP stops Windows services.
+
+Stopping a service cancels any network connections the service is
+using. Also, some services are dependent on others. Stopping one
+service can stop others.
+
+Some services cannot be stopped.
+
+service   May be one of the following services:
+   BROWSER
+   DHCP CLIENT
+   FILE REPLICATION
+   NETLOGON
+   REMOTE ACCESS CONNECTION MANAGER
+   ROUTING AND REMOTE ACCESS
+   SCHEDULE
+   SERVER
+   SPOOLER
+   TCP/IP NETBIOS HELPER
+   UPS
+   WORKSTATION
+
+NET STOP can also stop services not provided with Windows.
+
+NET HELP command | MORE displays Help one screen at a time.
+
+===== Q2: dir /? =====
+Displays a list of files and subdirectories in a directory.
+
+DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]
+  [/O[[:]sortorder]] [/P] [/Q] [/R] [/S] [/T[[:]timefield]] [/W] [/X] [/4]
+
+  [drive:][path][filename]
+              Specifies drive, directory, and/or files to list.
+
+  /A          Displays files with specified attributes.
+  attributes   D  Directories                R  Read-only files
+               H  Hidden files               A  Files ready for archiving
+               S  System files               I  Not content indexed files
+               L  Reparse Points             O  Offline files
+               -  Prefix meaning not
+  /B          Uses bare format (no heading information or summary).
+[...]
+  /R          Display alternate data streams of the file.
+  /S          Displays files in specified directory and all subdirectories.
+  /T          Controls which time field displayed or used for sorting
+[...]
+
+===== Q4: help wevtutil =====
+This command is not supported by the help utility.  Try "wevtutil /?".
+
+===== Q4: wevtutil /? =====
+Windows Events Command Line Utility.
+
+Enables you to retrieve information about event logs and publishers, install
+and uninstall event manifests, run queries, and export, archive, and clear logs.
+[...]
+wevtutil COMMAND [ARGUMENT [ARGUMENT] ...] [/OPTION:VALUE [/OPTION:VALUE] ...]
+
+Commands:
+
+el | enum-logs          List log names.
+gl | get-log            Get log configuration information.
+sl | set-log            Modify configuration of a log.
+ep | enum-publishers    List event publishers.
+gp | get-publisher      Get publisher configuration information.
+im | install-manifest   Install event publishers and logs from manifest.
+um | uninstall-manifest Uninstall event publishers and logs from manifest.
+qe | query-events       Query events from a log or log file.
+[...]
+To learn more about a specific command, type the following:
+
+wevtutil COMMAND /?
+
+===== Q4: wevtutil qe /? =====
+Read events from an event log, log file or using structured query.
+
+Usage:
+
+wevtutil { qe | query-events } <PATH> [/OPTION:VALUE [/OPTION:VALUE] ...]
+[...]
+/{rd | reversedirection}:[true|false]
+Event read direction. If true, the most recent events are returned first.
+
+/{f | format}:[XML|Text|RenderedXml]
+The default value is XML. If Text is specified, prints events in an
+easy to read text format, rather than in XML format. If RenderedXml, prints
+events in XML format with rendering information. Note that printing events in
+Text or RenderedXml formats is slower than printing in XML format.
+[...]
+/{c | count}:<n>
+Maximum number of events to read.
+[...]
+Example:
+
+The following example displays the three most recent events from the Application
+log in text format.
+
+wevtutil qe Application /c:3 /rd:true /f:text
+
+===== Q4: wevtutil qe System /c:20 /rd:true /f:text | findstr "Event.ID" =====
+  Event ID: 7040
+  Event ID: 7040
+  Event ID: 7040
+  Event ID: 7040
+  Event ID: 16
+  Event ID: 16
+  Event ID: 16
+  Event ID: 19
+  Event ID: 16
+  Event ID: 7040
+  Event ID: 43
+  Event ID: 44
+  Event ID: 44
+  Event ID: 44
+  Event ID: 16
+  Event ID: 16
+  Event ID: 16
+  Event ID: 16
+  Event ID: 15
+  Event ID: 16
